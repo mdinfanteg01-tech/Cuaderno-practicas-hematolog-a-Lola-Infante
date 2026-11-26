@@ -115,10 +115,10 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 - **Fecha real de realización:** 26/11/2026
 - **Grupo:** 2º LCB
 - **Pareja de trabajo, si procede:Trabajo individual
-- **Rol o tarea principal:** Tecnico
+- **Rol o tarea principal:** Técnico
 - **Modalidad realmente realizada:** Real autorizada
 - **Caso elegido:** A 
-- **Código o descripción del material/dataset:** Caso ficticio P12; no incluyas datos personales o clínicos
+- **Código o descripción del material/dataset:** Caso ficticio P12
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -130,11 +130,11 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 |---|---|
 | Instrumental | Calculadora básica. |
 | Equipos | No aplica; actividad documental sin analizador ni muestra. |
-| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
+| Reactivos/materiales | No aplica.
 
 | Residuo previsto | Tipo |
 |---|---|
-| Papel usado, si se desecha  No aplica.
+|  No aplica.
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -144,8 +144,8 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
-| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
+| Cálculos (si procede) | Caso A completado. |
+| Configuración de equipos (si procede) |  Empleo  de calculadora.
 | Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
 
 ### Caso A
@@ -216,10 +216,12 @@ Clasifica el caso elegido como microcítico, normocítico o macrocítico según 
 
 Calculos:
                                                                                        Valores de referencia
-VCM=HCT(%)x10/RCB(millones/uL)                 28x10/3,60= 280/3,60= 77,78fL                    80-100fL         Disminuido(Microcitosis)
-HCM=Hb(g/dL)x10/RCB(millones/uL)               8,0x10/3,60=80/3,60=22,22pg                      27-32pg          Disminuido(Hipocromía)
-CHCM=Hb(g/dL)x/HCT(%)                          8,0x100/28=800/28=28,57g/dL                      32-36g/dL        Disminuido(Hipocromía)
-RDW-CV=(Desviación estandar(fL)/VCM(fL))x100   (14,8/77,78)x100=0,19028x100=19,03%              11,5-14,,5%      Elevado (Anisocitosis)
+VCM=HCT(%)x10/RCB(millones/uL)                  28x10/3,60= 280/3,60= 77,78fL                    80-100fL         Disminuido(Microcitosis)
+HCM=Hb(g/dL)x10/RCB(millones/uL)                8,0x10/3,60=80/3,60=22,22pg                      27-32pg          Disminuido(Hipocromía)
+CHCM=Hb(g/dL)x/HCT(%)                           8,0x100/28=800/28=28,57g/dL                      32-36g/dL        Disminuido(Hipocromía)
+RDW-CV=(Desviación estandar(fL)/VCM(fL))x100    (14,8/77,78)x100=0,19028x100=19,03%              11,5-14,,5%      Elevado (Anisocitosis) 
+
+
 Interpretación:
 -Estado de masa eritrocitaria(RBC, Hby HCT):
 Los tres parámetros primarios se encuentran marcadamente por debajo del limite inferior de referencia tanto para hombres como para mujeres adultos. Esto confirma un cuadro de anemia moderada. Se descarta eritrocitosis.
