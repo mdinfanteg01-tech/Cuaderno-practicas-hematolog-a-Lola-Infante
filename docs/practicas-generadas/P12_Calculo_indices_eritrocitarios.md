@@ -152,14 +152,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,60 × 10¹²/L |
-| Hb |  |  |  | 80 g/L |
-| Hct |  |  |  | 28 % |
-| VCM |  |  |  |  |77,78fL
-| HCM |  |  |  |  |22,22pg
-| CHCM |  |  |  |  28,57g/dL|
+| RBC |Recuento de Eritrocitos |  |RCB(millones/uL)=HCT(%)x10/VCM(fL)  | 3,60 × 10¹²/L |
+| Hb | Hemoglobina |  |  | 80 g/L |
+| Hct | Hematocrito  |  |  | 28 % |
+| VCM | Volumen Corpuscular Medio |  |  VCM=HCT(%)x10/RBC(millones/uL)(%)x10  |77,78fL
+| HCM | Hemoglobina Corpuscular Media|  |  |HCM=Hb(g/dL)x10/RBC(millones/uL)  |22,22pg
+| CHCM |Concentración de Hemoglobina Corpuscular Media  |  | CHCM=Hb(g/dL)x100/HCT(%) |  28,57g/dL|
 | DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
-| RDW-CV |  |  |  |  |10,03%
+| RDW-CV | Variación de Tamaño |  |  |RDW-CV=(Desviación Estandar(fL)/VCM(fL)x100  |10,03%
 
 ### Caso B
 
