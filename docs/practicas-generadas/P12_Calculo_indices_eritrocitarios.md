@@ -278,7 +278,7 @@ Volumen corpuscular medio VCM, es la piedra angular para la clasificación morfo
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
 | Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | / pendiente de revisión / entregado / corregido] |
 
 
 
