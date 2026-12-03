@@ -103,7 +103,7 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 - **Nombre y apellidos:** Lola Infante García
 - **Fecha real de realización:** 01/12/2026
 - **Grupo:** 2º LCB
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
+- **Pareja de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal:** Técnico
 - **Modalidad realmente realizada:** Tinción real supervisada.
 - **Origen de la muestra:**  Sangre capilar propia.
@@ -137,8 +137,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Microscopio/objetivos empleados; temporización y pH/dilución conforme al inserto, etiqueta o instrucciones del fabricante] |
+| Cálculos (si procede) | Dilución de la tinción de Wright.md (Base 0.5mL + 0.5mL) |
+| Configuración de equipos (si procede) | Microscopio/objetivos empleados; temporización y pH/dilución conforme al inserto, etiqueta o instrucciones del fabricante |
 | Características del producto o resultado final | [Aspecto del frotis teñido: contraste, fondo, precipitados y conservación celular; origen de muestra, modalidad y limitaciones] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
