@@ -290,12 +290,13 @@ monocito.jpg)
 
 ### Imagen 13 — Gestión de residuos de colorantes
 
-- **Archivo previsto:** `../assets/P07/P07_13_gestion_residuos.jpg`
+- **Archivo previsto:** `../assets/P07/P07_13_gestion_res<img width="1200" height="1600" alt="WhatsApp Image 2026-12-03 at 19 20 16" src="https://github.com/user-attachments/assets/b47d6818-873b-4b67-93d0-4ac39ebfd5ac" />
+iduos.jpg`
 - **Texto alternativo:** Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.
 - **Pie de foto:** Recipientes rotulados y separados para residuo químico, biológico y punzocortante.
 - **Imagen del alumnado:** 
 
-![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/P07_13_gestion_residuos.jpg)
+![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.g)
 
 *Figura 13. Gestión de residuos de colorantes; identifica la modalidad y evita mostrar etiquetas con datos personales.*
 
