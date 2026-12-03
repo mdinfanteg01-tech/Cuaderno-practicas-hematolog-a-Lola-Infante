@@ -1,22 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 title: "P06 — Tinción de May-Grünwald-Giemsa"
 practice_id: "P06"
 unit: "UD1"
@@ -114,7 +95,7 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** Lola Infante Garcia
+- **Nombre y apellidos:** Lola Infante García
 - **Fecha real de realización:** 10/11/2026
 - **Grupo:** 2º LCB
 - **Pareja de trabajo, si procede:**  Trabajo individual
