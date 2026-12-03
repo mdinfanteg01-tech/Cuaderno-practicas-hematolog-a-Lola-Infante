@@ -316,7 +316,7 @@ El resultado depende del producto, del pH del tampón y de los tiempos indicados
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
-<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/2cd741e9-c601-4fba-929a-3605490adf1f" />
+
 
 Alcancé el objetivo de reconocer la utilidad y los límites de la tinción de Wright y de valorar su calidad técnica.
 
