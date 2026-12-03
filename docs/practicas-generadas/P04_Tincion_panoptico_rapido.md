@@ -139,7 +139,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 |---|---|
 | Cálculos (si procede) | No aplica |
 | Configuración de equipos (si procede) |  microscopio optico nº 8  y objetivo empleados ; anota solo la configuración realmente usada y el uso de aceite no procede. |
-| Características del producto o resultado final | [Describe zona de lectura, contraste, fondo, precipitados, artefactos y conservación celular; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
+| Características del producto o resultado final |  Zona de lectura bien delimitada en la transición entre el cuerpo y la cola de la extensión. Los eritrocitos aparecen en monocapa, separados y sin solaparse, los leucocitos están repartidos de forma homogénea, sin acumularse en los bordes ni en la cola. Contraste, bueno. Los eritrocitos son rosa-anaranjados y conservan la palidez central. Los nucleos de los leucocitos son azul violeta, con cromatina bien definida. los gránulos de eosinófilos (rojo-anaranjados) y basofilos (azul-oscuro). Fondo, a veces con demasiado tinte residual. Precipitados y artefactos  a veces se observan  burbujas o demasiado colorante. Conservación celular, buena los eritrocitos no estan crenados, los linfocitos no muestran vacuolas ni degeneración nuclear. Valoración, preparación técnicamente valorable. Esta valoración es técnica, no diagnóstica.|
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -149,8 +149,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `<img width="1600" height="1200" alt="P04_01_materiales" src="https://github.com/user-attachments/assets/10574e0b-a5b4-4907-8dd5-129457c6fd1c" />img width="1600" height="1200" alt="P<img width="1600" height="1200" alt="<img width="1600" height="1200" alt="P04_01_materiales" src="https://github.com/user-attachments/assets/37974bc7-3f7e-4f9d-a4c4-d469e7e515c8" />" src="https://github.com/user-attachments/assets/2612ff24-e390-4ee5-9500-4e11a99ee00f" />" src="https://github.com/user-attachments/assets/1af4b26c-c99a-4036-a242-d9ab0562cfd8" />g`
 - **Texto alternativo:** Materiales y equipos preparados para la tinción panóptico rápido.
-- **Pie de foto:** [Identifica el kit, los recipientes, el microscopio y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y exp
+- **Pie de foto:** Materiales y equipos. Imagen Propia.
+- **Imagen del alumnado:** 
 
 5. Friedman and Young. Effectsdo.](../assets<img width="1600" height="1200" alt="<img width="1600" height="1200" alt="P04_01_materiales" src="https://github.com/user-attachments/assets/578fbefa-d515-47cf-b9ea-2b2b543f584c" /> src="https://github.com/user-attachments/assets/b5bf988a-0bb1-40ec-93f6-50b287707bac" />jpg)
 
@@ -160,8 +160,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../asset<img width="1320" height="1038" alt="P04_02_ extensión" src="https://github.com/user-attachments/assets/240fe7f6-01e1-4203-9ed4-2e5cee2676fb" />g`
 - **Texto alternativo:** Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:**  Frotis. Imagen propia.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../<img width="1320" height="1038" alt=<img width="1320" height="1038" alt="P04_02_ extensión" src="https://github.com/user-attachments/assets/1eb901ea-57b6-4155-b97b-cad4a76b047e" />" src="https://github.com/user-attachments/assets/1786d08b-0bf3-4db8-8193-72f725619ae8" />)
 
@@ -171,8 +171,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_03_inmersion_colorante.jpg`
 - **Texto alternativo:** Portaobjetos con el frotis sumergido en una de las soluciones panópticas.
-- **Pie de foto:** [Indica en cuál de las tres soluciones se realiza la inmersión y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Inmersión en Verde Malaquita, Eosina y Azul de Metileno.
+- **Imagen del alumnado:** 
 
 ![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/<img width="1200" height="1600" alt="WhatsApp Image 2026-10-20 at 14 26 13" src="https://github.com/user-attachments/assets/35458a91-9dd9-493e-b136-0a9362198404" />)
 
@@ -182,8 +182,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción panóptico rápido y el secado.
-- **Pie de foto:** [Describe el aspecto general y la modalidad/origen de la imagen, sin atribuir hallazgos no observados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Extensión sanguinea.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../asset<img width="1600" height="1200" alt="P04_extensionteñida" src="https://github.com/user-attachments/assets/5a970283-21a1-4670-a9cb-5c413ea22c92" />)
 
@@ -193,8 +193,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P<img width="1200" height="1600" alt="P04_eritrocitos" src="https://github.com/user-attachments/assets/4c2306f9-3743-4afe-abc0-e17745be3809" />`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eritrocitos observados en la extensión.
+- **Imagen del alumnado:**
 
 ![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets<img width="1200" height="1600" alt="P04_05_eritrocitos" src="https://github.com/user-attachments/assets/e7554206-87e1-483d-8c67-8e06b28641fa" />)
 
@@ -204,8 +204,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Neutrofilo observado en extensión sanguinea.
+- **Imagen del alumnado:**
 
 ![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04pg<img width="1200" height="1600" alt="P05 08 neutrolfilo, monocitos" src="https://github.com/user-attachments/assets/91d57a72-2df6-4c5d-bf65-967557ac167b" />)
 
@@ -215,8 +215,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_07_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Basófilo observado en extinción sanguínea.
+- **Imagen del alumnado:** 
 
 ![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_07_basofilo.jpg)
 
@@ -226,8 +226,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eosinófilo observado en extinción sanguinea.
+- **Imagen del alumnado:** 
 
 ![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1600" height="1200" alt="Eosinofilo" src="https://github.com/user-attachments/assets/dff9c592-f63d-4b4b-ac3a-16751042faa8" />)
 
@@ -237,8 +237,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Monocito observado en extensión sanguinea.
+- **Imagen del alumnado:** 
 
 ![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P<img width="1200" height="1600" alt="monocito" src="https://github.com/user-attachments/assets/8a15e091-8be2-4eeb-b979-dddcb03af5f2" />)
 
@@ -248,8 +248,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Linfocito observado en extensión sanguinea.
+- **Imagen del alumnado:** 
 
 ![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04<img width="1600" height="1200" alt="linfocito" src="https://github.com/user-attachments/assets/17695cfc-76db-481d-ac04-da8607af7544" />)
 
@@ -259,8 +259,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** No se observaron plaquetas.
+- **Imagen del alumnado:** 
 
 ![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04<img width="1448" height="1086" alt="WhatsApp Image 2026-11-17 at 19 24 45" src="https://github.com/user-attachments/assets/06aa02fb-c68b-495d-bd4b-fd022fe171bb" />
 )
@@ -276,48 +276,52 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la secuencia funcional de fijación/tinción y evaluar una preparación por contraste, precipitados, artefactos y zona de lectura. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
+El contraste rosa-azul indica que la secuencia fijador, eosina y azul, junto con el aclarado, fue adecuada. El fondo limpio apunta a un aclarado suave y a un escurrido correcto entre soluciones. La buena conservación celular, sin crenación ni vacuolización, es compatible con un frotis bien extendido, bien secado y con una muestra en buen estado.  En conjunto, la preparación es técnicamente valorable. Aunque la extensión no es del todo correcta por la inexperiencia.
 
-[Escribe aquí tu interpretación técnica.]
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento aplicado a tu frotis de P03 permitió alcanzar el objetivo de obtener una tinción valorable? Justifica tu valoración a partir del resultado observado y señala la limitación que más condicionó la conclusión.
 
-[Escribe aquí tu conclusión.]
+La extensión correcta tiene estas evidencias: 
+Zonas de lectura en monocapa, con eritrocitos separados y sin solaparse. Distribución no acumulados en los bordes ni en la cola. Ausencia de estrías y huecos o ruido de fondo. El frotis tiene fallos en la extensión ya que son nuestras primeras extensiones. Aún así el procedimiento permitió una extensión valorable. Esta valoración es técnica no diagnostica.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde individualmente y relaciona cada respuesta con datos, observaciones o imágenes de esta ficha.
 
 **1. Procedimiento:** Considerando que la técnica exige sumergir el portaobjetos 5 veces durante 1 segundo en cada uno de los tres reactivos, ¿qué consecuencias visuales tendría prolongar o reducir significativamente estos tiempos de inmersión?
-
-   [Respuesta del alumnado]
+Procedimiento:
+Prolongar la tinción, se vuelve excesiva. El fondo y  los núcleos se oscurecen, se pierde el detalle de la cromatina y los eritrocitos salen muy rojizos o azulados. Aumentan también los precipitados.
+Reducir la tinción, queda pálida y con poco contraste. Los núcleos se definen mal y los gránulos de basófilos y eosinófilos casi no se ven.
+Fijación insuficiente, las células se conservan mal y pueden aparecer deformadas.
 
 **2. Interpretación:** Teniendo en cuenta que la eosina (Panóptico n.º 2) tiñe de rosáceo las estructuras básicas y el Panóptico n.º 3 tiñe de azulado las estructuras ácidas, ¿qué orgánulos o tipos celulares concretos presentes en la sangre se deberían ver con cada color?
-
-   [Respuesta del alumnado]
+ 
+Eosina, tiñe estructuras acidófilas. Hemoglobina de los eritrocitos. Gránulos de los eosinófilos, rojo-anaranjados. Citoplasma del neutrófilo, rosa pálido.
+Azul tiñe estructuras basófilos. Núcleos (cromatina) de todos los leucocitos. Citoplasma del linfocito, azul claro por su contenido en ARN. Citoplasma del monocito, gris-azulado. Gránulos del basófilo, azul-violeta oscuro. Gránulos de las plaquetas, lila-purpura.
+En un frotis no se ven orgánulos como tales, solo núcleos, gránulos y la basófila del citoplasma.
 
 **3. Conclusiones:** Imagina que concluyes que el resultado anómalo se debió a que la sangre era antigua. ¿Qué pruebas o evidencias visuales de tu observación microscópica te permitieron descartar que el error estuviera en una mala ejecución de la extensión sanguínea inicial?
 
-   [Respuesta del alumnado]
+Esta practica me ha ayudado a entender que la tinción es solo el último paso de una cadena, la calidad del resultado depende del frotis, del secado, del orden de las soluciones, del tiempo de inmersión y del aclarado. En mi preparación, el buen contraste entre el rosa de los eritrocitos y el azul-violeta de los nucleo, junto con un fondo limpio
 
-**4. Aprendizaje y transferencia:** ¿Qué paso específico del proceso manual (la realización del frotis inicial, tinción, observación) crees que debes seguir perfeccionando para asegurar el éxito en futuras extensiones sanguíneas?
-
-   [Respuesta del alumnado]
+**4. Aprendizaje y transferencia:** ¿Qué paso específico del proceso manual (la realización del frotis inicial, tinción, observación) crees que debes seguir perfeccionando para asegurar el éxito en futuras extensiones sanguíneas.
+Debo  seguir practicando las extensiones sanguíneas, la realización del frotis es lo que me resulta mas complicado.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [20/11/2026] |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | Individual  |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Resultado | apartado 9.1 |
+| Interpretación | apartado 12 |
+| Incidencias y acciones |  apartado 11 |
 | Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | pendiente de revisión / entregado / corregido] |
