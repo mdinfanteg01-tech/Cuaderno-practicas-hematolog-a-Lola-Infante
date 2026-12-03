@@ -152,7 +152,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Identifica el colorante, el tampón, los recipientes y el microscopio; indica el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/P07_01_materiales.jpg)
+![Materiales y equipos preparados para la tinción de Wright.](../assets<img width="1600" height="1200" alt="WhatsApp Image 2026-12-03 at 08 54 47" src="https://github.com/user-attachments/assets/7e4f0277-5038-4a6f-a8ac-03e887e27b9a" />
+)
 
 *Figura 1. Materiales y equipos previstos; indica cuáles se utilizaron realmente.*
 
@@ -163,7 +164,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/P07_02_extension_previa.jpg)
+![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/<img width="1320" height="1038" alt="WhatsApp Image 2026-10-25 at 22 01 59" src="https://github.com/user-attachments/assets/1590e7b6-0b08-4f31-bb28-29c3d6bf0332" />
+)
 
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
 
