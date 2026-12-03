@@ -261,7 +261,8 @@ runwald.jpg
 - **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
+![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P<img width="1600" height="1200" alt="WhatsApp Image 2026-12-03 at 19 32 08" src="https://github.com/user-attachments/assets/3e5ff806-efb5-48b8-9092-4114ca6c8986" />
+06_10_linfocito.jpg)
 
 *Figura 10. Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
