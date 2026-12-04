@@ -181,7 +181,8 @@ runwald.jpg
 
 ### Imagen 5 — Eritrocitos
 
-- **Archivo previsto:** `../assets/P06/P06_05_eritrocitos.jpg`
+- **Archivo previsto:** `../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/09dd59a4-f20d-4baf-ae67-78677ba661cb" />
+.jpg`
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -219,7 +220,8 @@ runwald.jpg
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
+![Basófilo observado en la extensión sanguínea teñida.](../assets<img width="1448" height="1086" alt="WhatsApp Image 2026-11-17 at 19 24 45 (1)" src="https://github.com/user-attachments/assets/1349388d-2b1a-4cd3-a033-9945628851f4" />
+/P06/P06_08_basofilo.jpg)
 
 *Figura 8. Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -236,7 +238,8 @@ runwald.jpg
 
 ### Imagen 10 — Linfocito
 
-- **Archivo previsto:** `../assets/P06/P06_10_linfocito.jpg`
+- **Archivo previsto:** `../assets/P06/P<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/24df17a3-5561-4927-8175-20f24aca70c7" />
+06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
