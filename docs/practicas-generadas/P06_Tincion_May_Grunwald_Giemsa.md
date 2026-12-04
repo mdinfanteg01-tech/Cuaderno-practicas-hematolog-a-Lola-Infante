@@ -111,13 +111,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Papel vegetal, cristalizador y puente de tincion, micropipeta |
+| Instrumental | Papel vegetal, portaobjetos y portaobjetos (extensor), lancetas, cristalizador y puente de tinción, micropipeta, pipeta Pasteur, frasco labador. EPI.|
 | Equipos | Microscopio |
-| Reactivos/materiales | May Grunwald - Giemsa |
+| Reactivos/materiales | May Grunwald - Giemsa, agua destilada, aceite de inmersión, muestra de sangre |
 
 | Residuo previsto | Tipo |
 |---|---|
-| Los colorantes, como la Giemsa o el colorante May Grunwald son residuos químicos que requieren un manejo especial, así que se depositan en el bidón de los residuos químicos | Las puntas de micropipetas y el papel vegetalUrbanos son asimilables a los urbanos / Punzocortantes como los portaobjetos al contenedor amarillo de objetos corto-punzantes / Biológicos o infecciosos, no aplica. |
+| Los colorantes, como la Giemsa o el colorante May Grunwald son residuos químicos que requieren un manejo especial, así que se depositan en el bidón de los residuos químicos | Las puntas de micropipetas y el papel vegetal Urbanos son asimilables a los urbanos / Punzocortantes como los portaobjetos o lancetas al contenedor amarillo de objetos corto-punzantes / Biológicos o infecciosos, no aplica. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -127,10 +127,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
-
+| Cálculos (si procede) | No aplica. Dilución según el fabricante. |
+| Configuración de equipos (si procede) | Microscopio óptico, objetivo 10x y 40x para localizar la zona de lectura y 100x con aceite de inmersión para la morfologia. |
+| Características del producto o resultado final | Ejecución propia. En la tinción vemos eritrocitos rosa-anaranjados, núcleos violetas, fondo limpio y células bien diferenciadas. Limitación: resultado de una sola extensión, sin diagnóstico.
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases principales del procedimiento y el resultado final. Incorpora solo imágenes cuya captura y publicación estén autorizadas. Identifica si cada evidencia es propia, de demostración, simulada o documental; no atribuyas al alumnado imágenes que no haya generado.
