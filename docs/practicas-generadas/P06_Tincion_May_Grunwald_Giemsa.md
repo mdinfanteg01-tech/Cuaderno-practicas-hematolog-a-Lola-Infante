@@ -138,8 +138,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Material preparado antes de empezar.
+- **Imagen del alumnado:** 
 
 ![Documenta los materiales y la preparación inicial de la actividad asignada.](../assets/<img width="1600" height="1200" alt="P06 01 preparación" src="https://github.com/user-attachments/assets/15b51c79-fedb-4e06-ac57-bf65d3900143" />)
 
@@ -149,8 +149,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_02_extension_sanguinea.jpg`
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
-- **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Extensión seca antes de teñir, con cabeza, cuerpo y cola reconocibles.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.](../assets/P06/<img width="1600" height="1200" alt="P06 02extension sanguinea" src="https://github.com/user-attachments/assets/16e4f714-b108-415b-96d0-1e067b17c56d" />
 P06_02_extension_sanguinea.jpg)
@@ -161,8 +161,8 @@ P06_02_extension_sanguinea.jpg)
 
 - **Archivo previsto:** `../assets/P06/P06_03_adicion_may_grunwald.jpg`
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
-- **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** May-Grünwald cubriendo la extensión sobre el puente (2-3min). Fase de fijación y primera tinción.
+- **Imagen del alumnado:** 
 
 ![Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.](../assets/P06/<img width="1536" height="2040" alt="P06 03 adición May Grunwald" src="https://github.com/user-attachments/assets/a920f9b1-2273-4a70-8c95-e80756b85c3b" />g)
 runwald.jpg
@@ -172,8 +172,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea teñida y seca, preparada para su observación microscópica.
-- **Pie de foto:** [Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Extensión teñida y seca, con aspecto rosa-vioáceo uniforme y sin precipitados visibles.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea teñida y seca, preparada para su observación microscópica.](../assets/P06/<img width="1536" height="2040" alt="P06 04 extensiones teñidas" src="https://github.com/user-attachments/assets/8f707aec-30aa-4035-a9e5-457db35c5807" />g)
 
@@ -184,8 +184,8 @@ runwald.jpg
 - **Archivo previsto:** `../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/09dd59a4-f20d-4baf-ae67-78677ba661cb" />
 .jpg`
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eritrocitos anucleados, redondeados, rosa-anaranjados, con palidez central.
+- **Imagen del alumnado:** 
 
 ![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
 
@@ -195,8 +195,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Neutrófilo: núcleo segmentado violeta oscuro y citoplasma rosa pálido con granulación fina.
+- **Imagen del alumnado:** 
 
 ![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
 
@@ -206,8 +206,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_07_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eosinófilo: núcleo bilobulado y gránulos grandes rojo-anaranjados.
+- **Imagen del alumnado:** 
 
 ![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
 
@@ -217,8 +217,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_08_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Basófilo. gránulos gruesos azul-violeta oscuro que pueden tapar el núcleo.
+- **Imagen del alumnado:** 
 
 ![Basófilo observado en la extensión sanguínea teñida.](../assets<img width="1448" height="1086" alt="WhatsApp Image 2026-11-17 at 19 24 45 (1)" src="https://github.com/user-attachments/assets/1349388d-2b1a-4cd3-a033-9945628851f4" />
 /P06/P06_08_basofilo.jpg)
@@ -229,8 +229,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Monocito: célula grande, núcleo indentado o reniforme y citoplasma gris-azulado.
+- **Imagen del alumnado:** 
 
 ![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
 
@@ -241,8 +241,8 @@ runwald.jpg
 - **Archivo previsto:** `../assets/P06/P<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/24df17a3-5561-4927-8175-20f24aca70c7" />
 06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Linfocito: núcleo redondo y denso, con escaso citoplasma azul claro.
+- **Imagen del alumnado:** 
 
 ![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P<img width="1600" height="1200" alt="WhatsApp Image 2026-12-03 at 19 32 08" src="https://github.com/user-attachments/assets/3e5ff806-efb5-48b8-9092-4114ca6c8986" />
 06_10_linfocito.jpg)
@@ -253,8 +253,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Plaqueta: fragmento pequeño púrpura en fondo azul pálido.
+- **Imagen del alumnado:** 
 
 ![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
 
@@ -264,8 +264,8 @@ runwald.jpg
 
 - **Archivo previsto:** `../assets/P06/P06_12_gestion_residuos_colorantes.jpg`
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Contenedor de residuos colorantes.
+- **Imagen del alumnado:** 
 
 ![Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P06/<img width="1200" height="1600" alt="P06 12 gestion de residuos y colorantes" src="https://github.com/user-attachments/assets/610017cc-ac1c-4259-bc62-bb251e74b1ea" />)
 
@@ -275,7 +275,7 @@ runwald.jpg
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | Tuvimos cuidado de respetar los tiempos de los colorantes y no dejar secar entre pasos. | Después esperamos bien el tiempo de secado|  |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -283,15 +283,19 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
-
-[Continúa la tabla si es necesario.]
-
+Eritrocito. | Rosa-anaranjado. | Eosina (acída) se une a la hemoglobina , que es básica. |
+Leucocitos.    Violeta-purpura.   Azures y azul de metileno (básicos) se unen al ADN (acido), el efecto Romanowsky da el purpura de la cromatina.
+Neutrófilo.    Rosa pálido con granulación fina lila.  Gránulos de afinidad neutra, con mezcla de eosina y azur.
+Eosinófilo.    Rojo-anaranjado. Proteinas muy básicas, fijan eosina (ácida)
+Basófilo.      Azul-violeta oscuro.  Contiene heparina e histamina, de carácter ácido, y fijan colorante básico.
+Monocito.      Gris-azulado. El ADN de los ribosomas, ácido, capta el azul de metileno.
+Linfocito.     Azul claro.   El ADN de los ribosomas, ácido, capta el azul de metileno.
+Plaquetas.     Gránulos púrpura en matriz azul pálido. Gránulos azurófilos con afinidad por los azures.
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Concluye qué ventajas e inconvenientes observas en la tinción de May-Grünwald-Giemsa con respecto a la tinción de Giemsa. Basa la comparación en la preparación realizada, el contraste y la diferenciación de los elementos formes, la secuencia de trabajo y cualquier limitación o incidencia observada. Distingue tus observaciones de la información teórica.
 
-[Escribe aquí tu conclusión comparativa.]
+Con respecto al Giemsa solo, la MGG ofrece mejor contraste y diferenciación de elementos formes. Se aprecia mejor la granulación de los leucocitos, la cromatina nuclear y las plaquetas, y el fondo queda más limpio. Esto se debe a que el May-Grúwald fija con metanol y tiñe a la vez con eosina y azul de metileno, y el Giemsa completa la diferenciación. Como inconvenientes, la secuencia es mas larga y exige controlar los tiempos de cada paso. Usa dos colorantes y más metanol, lo que genera más residuo químico, y la solución de Giemsa debe prepararse en el momento. Un exceso de tiempo, un colorante sin filtrar o dejar secar la extensión producen precipitados y falsean la lectura. Esta comparación se apoya en la teoria y en una sola extensión, sin valor diagnóstico.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -299,36 +303,36 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Control del tiempo de fijación y tinción:** ¿Cómo afectó el tiempo exacto de exposición al colorante May-Grünwald (fijación con metanol) a la adherencia de la muestra o al contraste final?
 
-   [Respuesta del alumnado]
+   Control del tiempo de fijación y tinción: El metanol del May-Grünwald fija las células al portaobjetos al precipitar las proteínas. Con un tiempo corto, la fijación es insuficiente y las células pueden desprenderse en el lavado o que dar mal teñidas. Con un tiempo largo o dejando secar el colorante, aparecen precipitados y excesos de coloración que restan contraste. Por eso repeté los 2-3 minutos indicados y no deje secar la extensión entre pasos.
 
 **2. Interpretación. Identificación de agregados plaquetarios vs. inclusiones:** Si detectas acumulaciones violáceas de pequeño tamaño, ¿qué características morfológicas o metodológicas te permiten diferenciar si se trata de agrupaciones plaquetarias reales o de un precipitado de azures de metileno?
 
-   [Respuesta del alumnado]
+   Un agregado plaquetario real muestra gránulos púrpura dentro de una matriz azul pálido (hialino), con bordes irregulares, y suele estar cerca de los hematíes o en la cola de la extensión. Un precipitado de azur aparece como gránulos oscuros y refrigerantes, de tamaño y forma desiguales, que se ven en distintos planos de enfoque y a menudo sobre las células o fuera de ellas. Para evitarlo conviene filtrar el colorante, lavar bien y no dejar secar la extinción durante la tinción.
 
 **3. Conclusiones. Nitidez de estructuras citoplasmáticas y nucleares:** ¿En qué elementos formes específicos o estructuras celulares se aprecia con mayor claridad la ventaja del efecto Romanowsky de la tinción combinada?
 
-   [Respuesta del alumnado]
+   La ventaja se ve sobre todo en los gránulos de los granulocitos (eosinófilo rojo-anaranjado, basófilo azul-violeta, neutrófilo de granulación fina), en la cromatina nuclear y en el citoplasma azulado de linfocitos y monocitos. También en la granulación de las plaquetas.
 
 **4. Aprendizaje y transferencia. Bioseguridad y gestión de residuos químicos:** ¿Qué hábito o medida de seguridad de la manipulación de metanol y colorantes es más eficaz para reducir riesgos ambientales y laborales?
 
-   [Respuesta del alumnado]
+   La medida mas eficaz es segregar los residuos en origen, en contenedores etiquetados, sin verter nunca colorantes ni metanol al desagüe. Con ella van el uso de EPI, trabajar con ventilación y mantener cerrados los frascos de metanol. Así se reducen la exposición a vapores y la contaminación ambiental.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P06` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [10/11/2026] |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
+| Agrupamiento | Individual  |
+| Modalidad y origen de evidencia | Propia |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Resultado | apartado 9.1 |
+| Interpretación | apartado 12 |
+| Incidencias y acciones |  apartado 11 |
 | Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega |  pendiente de revisión / entregado / corregido] |
 
 
 
