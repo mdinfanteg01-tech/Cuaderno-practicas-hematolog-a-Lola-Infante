@@ -241,8 +241,6 @@ No se detectaron incidencias
 Explica qué capas observaste en la muestra real con EDTA y cómo la centrifugación las separó. Relaciona la transferencia con la preservación de la interfaz celular, y distingue plasma de componentes transfusionales preparados mediante procesos validados. Separa observación e inferencia; no atribuyas esterilidad, ausencia de plaquetas ni utilidad clínica a la muestra.
 
 Se observan tres capas, plasma, capa leucocitaria y capa de eritrocitos, aunque el plasma tiene un color rojizo debido a la lisis de eritrocitos.
-<img width="1536" height="2040" alt="P02 01 muestra puesto" src="https://github.com/user-attachments/assets/02afaaf1-27f3-4572-858b-39a03c587bef" />
-
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
