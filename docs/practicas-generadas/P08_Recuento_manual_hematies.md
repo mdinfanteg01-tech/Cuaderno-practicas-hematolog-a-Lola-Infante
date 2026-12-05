@@ -255,14 +255,15 @@ th="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 31" src="https:/
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Aplicar reglas de recuento, volumen, dilución y unidades a la muestra o modalidad asignada, y comprobar la coherencia de los registros. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
-
-[Escribe aquí tu interpretación técnica.]
+Observación, los cinco cuadrantes tienen 26, 27, 32, 31 y 36 hematíes. N= 152, con una media de 30,4 y desviación típica de 4,0= 5,5, así que no hay indicio de distribución irregular.
+Cálculo. Con dilución 1:200 y 0,02 uL contados: 152 x 10 000 = 1 520 000 hematíes /uL = 1,52 x 10^12 hematíes / L. El error estadístico de Poisson es aproximadamente 1/V152 = 8 %.
+Hipótesis. El valor queda bastante por debajo del orden de magnitud habitual para sangre humana (unas 100 células por cuadrante con 1:200). Una explicación posible es que la dilución real fuera mayor que 1:200 con 1:400 el factor seria 20 000 y el resultado 3,04 x10^12 hematies / L. Tambien pudo influir una mezcla insuficiente o una muestra distinta de la habitual. Ninguna de estas hipotesis está comprobada.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo y conecta tu conclusión con el recuento, los cálculos y el procedimiento realmente realizados. Explica qué evidencia la sostiene y cuáles fueron sus limitaciones.
 
-[Escribe aquí tu conclusión.]
+He aplicado la regla de recuento en cinco cuadrantes, el volumen contado y el factor de dilución, y obtengo 1,52 x 10^12 hematíes/L (1,52x10^6uL) bajo el supuesto de dilución 1:200. La evidencia que lo sostiene es una distribución homogénea entre cuadrantes y un calculo coherente con la formula. 
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -270,36 +271,45 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso previo a la lectura al microscopio (homogeneización de la dilución, colocación del cubreobjetos o carga por capilaridad) resultó más crítico en tu caso y cómo verificaste que se ejecutó correctamente?
 
-   [Respuesta del alumnado]
+   El paso más critico es la preparación y homogeneización de la dilución, porque el factor 10 000 para la dilución real de 1:200 es valido. La distribución fue homogénea ( 26-36 por cuadrante, sin zonas vacías), lo que apoya una carga correcta. Pero el recuento bajo (unas 30 células por cuadrante) indica que la dilución es lo que mas hay que verificar. También podría ser sangre de procedencia animal.
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-   [Respuesta del alumnado]
+   Factor 5 000 en vez de 10 000 (dilución real 1:200): 152 x 5 000 = 760 000 hematíes/uL = 0,76 x 10^12 hematies /L, un 50 % menos que el valor correcto (1,52 x 10^12).
+   Factor 10 000 con una dilución real 1:100 el valor correcto sería 152 x 5 000= 760 000/uL, aplicar 10 000 da 1 520 000/uL =1,52x 10^12,    un 100% más. 
+Aspirar aire (por ejemplo la mitad de la sangre): la dilución real sería 1:400; aplicando 10 000 se obtiene 1,52 x 10^12/ L, mientras que el valor correcto con 20 000 sería 3,04 x 10^12/L, es decir, un 50% menos. La señal de alarma es un recuento por cuadrante bajo (aquí, unas 30 células).
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
-   [Respuesta del alumnado]
+   Volumen contado muy pequeño (0,02 uL): con 152 células el error de Poisson es aproximadamente 8%, y cualquier error de dilución se multiplica por 10 000
+   Distribución en la cámara y células en los bordes: dependen de la regla aplicada.
+   Un solo lado contado: no hay comprobación de concordancia ni promedio.
+   Fatiga visual y subjetividad del contador.
+   Tolerancias del material. exactitud de micropipeta, profundidad real de la cámara y asentamiento del cubreobjetos.
+   Evaporación y sedimentación durante el reposo y la lectura.
 
 **4. Aprendizaje y transferencia:** Si tuvieras que formar a un compañero que realiza esta práctica por primera vez, ¿qué tres consejos prácticos le darías basándote en los errores o dificultades que has encontrado hoy?
 
-   [Respuesta del alumnado]
+   1. Pipetear con cuidado el volumen de sangre, sin aire, y mezclar bien la dilución justo antes de cargar.
+   2. Contar siempre los dos lados de la cámara y compárarlos antes de dar el resultado.
+   3. Antes de calcular, comprobar el orden de magnitud: unas 100 células por cuadrante con 1:200 de dilución.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 19/11/2026 |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento |  pareja/ Allison |
 | Modalidad y origen de evidencia | [Completa] |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Controles |  No procede] |
+| Resultado |  apartado 9.1 |
+| Interpretación |  apartado 12|
+| Incidencias y acciones |  apartado 11 |
 | Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | pendiente de revisión / entregado / corregido |
 
 
 
