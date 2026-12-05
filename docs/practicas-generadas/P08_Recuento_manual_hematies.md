@@ -124,13 +124,14 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 | Elemento | Listado del alumnado |
 |---|---|
 | Instrumental | Papel vegetal, portaobjetos, cubreobjetos, vaso de precipitado, tubo Eppendorf, gradillas, Cámara de Neubauer, pipetas puntas de pipetas. EPI.
-| Equipos |Microscopio.|
-| Reactivos/materiales | Sangre del laboratorio E001026051345, diluyente liquido de Hayem.|
+| Equipos |Microscopio óptico (objetivo 10x psrs enfocar la retícula y 40x para contar)|
+| Reactivos/materiales | Sangre del laboratorio E001026051345 con EDTA autorizada para docencia, diluyente liquido de Hayem no se usa, por lo que no se genera residuo químico. Suero fisiológico como diluyente|
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+| Puntas de micropipeta y tubo con la dilución | Biologico o Infecciosos
+  Guantes y gasas con sangre | Biológicos o infecciosos
+  Papeles sin contaminar     Asimilables a los urbanos.
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
