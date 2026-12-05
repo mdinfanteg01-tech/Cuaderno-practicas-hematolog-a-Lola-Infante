@@ -258,19 +258,19 @@ P05_02_extension_previa
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
-
+| Células demasiado teñidas. |  | Puede ser por un lavado insuficiente. | El contraste no es claro. |
+  Estrías en la extensió.         Angulo o velocidad inadecuados.         Alteran la distribución celular y la lectura.
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-[Escribe aquí tu interpretación técnica.]
+La extensión teñida presenta estrías y exceso de colorante, con contraste y fondo poco adecuados para valorar las estructuras. Aún así muestra nucleas purpura, eritrocitos rosa-salmón y fondo mas o menos limpio. No se formulan diagnosticos.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
 
-[Escribe aquí tu conclusión.]
+La tinción permite ver estructuras en ocasiones con exceso de colorante para obtener mejores resultados en la repetición intentaremos un frotis mas uniforme y un lavado mas adecuado.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -278,34 +278,34 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
 
-   [Respuesta del alumnado]
+   La decisión que mas influye en el resultado es el diluyente y su pH (7,2) junto con el tiempo de tinción, porque determinan el equilibrio entre el azul y el rosa. También pesan el origen y el anticoagulante: la heparina puede interferir en la tinción y el EDTA es el esperable. 
 
 **2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
 
-   [Respuesta del alumnado]
+   Se distingue por el color. Lo que fija eosina (colorante ácido, aniónico) se ve rosa o rojo-anaranjado: hemoglobina de los eritrocitos y gránulos de los eosinófilos. Lo que fija azul de metileno y azures (básicos, catiónicos) se ve azul o púrpura: núcleos (ADN), citoplasma rico en ARN como el del linfocito y gránulos de basófilos. Cada colorante se une por atracción electrostática a estructuras de carga opuesta. El pH 7,2 mantiene ese equilibrio, y la combinación de azur y eosina da la gama púrpura típica del efecto Romanowsky.
 
 **3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
 
-   [Respuesta del alumnado]
+   Giemsa tiñe la cromatina del parásito de rojo-magenta y su citoplasma de azul, con buen contraste frente a los eritrocitos rosados y al fondo. Eso permite ver parásitos intraeritrocitarios (como Plasmodium) y extracelulares (como tripanosomas o microfilarias) en sangre periférica. Las evidencias son esa afinidad tintorial diferencial y que la OMS la recoge en su SOP 07 a para malaria. Observación documental. 
 
 **4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
 
-   [Respuesta del alumnado]
+   La sangre es potencialemnte infecciosa. El metanol es inflamable y toxico (inhalación, contacto, ingestión), por lo que se trabaja con ventilación, lejos de fuentes de ignición, con bata, guantes y mascarilla, y consultando las FDS. Se comunica cualquier exposición al profesor. Residuos: los restos de Giemsa y metanol van a ruta química separada. no al desagüe, el material con sangre, a biologicos, los portaobjetos rotos, a punzocortantes y los envases limpios a urbanos. 
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P05` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [27/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
+| Agrupamiento |  Trabajo Individual|
+| Modalidad y origen de evidencia | Propia |
 | Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Materiales, equipo o fuente usados | Figura en apartados anteriores |
+| Controles |  No procede] |
+| Resultado | apartado 9.1 |
+| Interpretación | apartado 12 |
+| Incidencias y acciones | apartado 11 |
 | Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega |  pendiente de revisión / entregado / corregido] |
