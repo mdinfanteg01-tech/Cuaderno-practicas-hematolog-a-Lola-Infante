@@ -216,7 +216,8 @@ _cuadrante_2.jpg)
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Upload<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d42fb3d6-8657-4d8c-bd62-784d6727447d" />
+![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Upload<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d42fb3d<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 11 12 (2)" src="https://github.com/user-attachments/assets/8cc49b81-d717-4d45-8f75-46c11cf7f9cf" />
+6-8657-4d8c-bd62-784d6727447d" />
 ing<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28" src="https://github.com/user-attachments/assets/>
  image.png…]()
 
