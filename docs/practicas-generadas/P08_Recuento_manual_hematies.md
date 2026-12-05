@@ -193,7 +193,8 @@ _carga_camara.jpg)
 - **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05_cuadrante_2.jpg)
+![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05![Uploading image.png…]()
+_cuadrante_2.jpg)
 
 ### Imagen 6 — Cuadrante 3
 
