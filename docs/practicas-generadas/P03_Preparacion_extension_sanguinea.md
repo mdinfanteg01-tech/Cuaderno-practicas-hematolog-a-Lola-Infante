@@ -125,14 +125,16 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Capilar heparinizado |
+| Instrumental |  Papel vegetal, portaobjetos, portaobjetos extensor, Capilar de micro hematocrito (heparinizado para sangre capilar directa, sin aditivo para transferir EDTA), lanceta de un solo uso, rotulador resistente. |
 | Equipos |  No aplica |
-| Reactivos/materiales | Papel vegetal Portaobjetos,  extensor, material de transferencia autorizado, gradillas, muestra aprobada, gota de sangre propia, guantes, antiséptico  y  papel material de limpieza |
+| Reactivos/materiales | Papel vegetal Portaobjetos,  extensor, material de transferencia autorizado, gradillas, gota de sangre propia, guantes, antiséptico  y  papel material de limpieza |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  | Urbanos o asimilables a los urbanos / Punzocortantes /  |
-
+|  Lanceta usada |            Punzocortantes  |
+   Capilares usados           Punzocortantes                                                                                              Portaobjetos con sangre       Punzocortantes
+Gasas con sangre              Biológicos o infecciosos.
+Guantes, envoltorios, papel   Urbanos o asimilables.
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -141,8 +143,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | No procede |
-| Configuración de equipos (si procede) | No procede |
+| Cálculos  No procede |
+| Configuración de equipos (si procede) | No aplica |
 | Características del producto o resultado final | [Número de extensiones  dos y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
@@ -153,7 +155,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P03_ 01_preparación" src="https://github.com/user-attachments/assets/5d3689d9-7d19-4390-9fc7-515c29150008" /> src="https://github.com/user-attachments/assets/739caffe-1ba0-4087-8742-557448cf0bd9" />" src="https://github.com/user-attachments/assets/1eb0556c-87f2-4a16-8979-8692bf33692b" /> src="https://github.com/user-attachments/assets/16ea2d52-6d4a-4573-8ec3-64a" />`
 - **Texto alternativ42e1cac7eo:** Papel vegetal  y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:**  Modalidad propia, preparación del material.
 - **Imagen del alumnado:** <img width="<img width="1600" height="1200" alt="P03_ 01_preparación" src="https://github.com/user-attachments/assets/d026b1b1-c71d-4079-9cd7-ba52b5d5cda0" />>]
 
 *Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
@@ -162,7 +164,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03_02_identificación" src="https://github.com/user-attachments/assets/ebce224a-e8cb-4244-8397-bd576f652e00" />" src="https://github.com/user-attachments/assets/0f10a1ba-e689-4853-914f-7ea3d7b2ae71" />" src="https://github.com/user-attachments/assets/bcd8522a-52ee-4732-b6fd-6a897df298e1" />" src="https://github.com/user-attachments/assets/35e4c932-8daa-4823-a253-e2d15263f60d" />`
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:** Portaobjetos de extensión sanguínea, modalidad  propia.
 - **Imagen del alumnado:** <i<img width<img width="1536" height="2040" alt="P03_02_identificación" src="https://github.com/user-attachments/assets/c97f8601-7bba-4ab2-a0b0-07370336c557" />>]
 
 *Figura 2. Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.*
@@ -171,7 +173,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03_ 03_gota_porta" src="https://github.com/user-attachments/assets/c94d9fb1-157a-42d1-854a-e7a02cef5e97" /> src="https://github.com/user-attachments/assets/878dd5a8-07c5-4849-a9a9-81e36150c600" />" src="https://github.com/user-attachments/assets/c289b7e8-0e1c-4ce8-9294-2a19030c7ae5" />" src="https://github.com/user-attachments/assets/4d317e33-ae73-47ac-bcaa-b99c0e67cb33" />`
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:** Preparación de extensión sanguínea, gota pequeña en el extremo.
 - **Imagen del alumnado:** [<img width="1200" height="1600" alt="P03_ 03_gota_porta" src="https://github.com/user-attachments/assets/b6b49768-6798-4a8a-84f5-8769129d1faa" />]
 
 *Figura 3. Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.*
@@ -180,7 +182,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03_04_angulación_exterior" src="https://github.com/user-attachments/assets/02b3b3e4-5185-4a74-8a23-c3c4be810c57" />r" src="https://github.com/user-attachments/assets/a24e7dc8-cc62-445a-bbec-29dc476c422f" />" src="https://github.com/user-attachments/assets/7ceff6c8-a80a-4ad9-9c69-e2cbb025cd6f" />r" src="https://github.com/user-attachments/assets/e80563e6-84b6-4100-9109-3bd2e4832c65" />`
 - **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:**  Preparación de extensión sanguínea, extensión desde la gota en la base del portaobjetos.
 - **Imagen del alumnado:** [<img width="1320" height="1038" alt="P03_04_angulación_exterior" src="https://github.com/user-attachments/assets/1f471f7b-f35f-4c73-a1ca-954c935a77e9" />]
 
 *Figura 4. Observa cómo se apoya el borde del extensor sobre la gota con un ángulo de 30–45°.*
@@ -189,7 +191,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03_05_ extensión final" src="https://github.com/user-attachments/assets/5375d300-005d-488f-b9f1-3a63d559e288" />" src="https://github.com/user-attachments/assets/abd6c61d-d5c0-46a6-92cd-2f3dc0699ce8" />" src="https://github.com/user-attachments/assets/6db70ba7-4ff6-4538-bedb-0ecbd525cabd" />" src="https://github.com/user-attachments/assets/9022eed2-9f0b-44b3-8a28-345bd62b789b" />`
 - **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
+- **Pie de foto:**  Extensión sanguínea seca. 
 - **Imagen del alumnado:** <img width="1536" height="2040" alt="P03_05_ extensión final" src="https://github.com/user-attachments/assets/3fd336d1-00a9-47b9-95e2-102cd12f7c27" />.]
 » y explica
 *Figura 5. Describe la extensión real obtenida y documenta sus características y defectos.*
@@ -246,11 +248,11 @@ Los conocimientos de esta practica los transferiré a la rutina diaria del labor
 | Fecha | [15/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
 | Agrupamiento | Individual|
-| Modalidad y origen de evidencia | [Completa] |
+| Modalidad y origen de evidencia | Modalidad propia |
 | Materiales, equipo o fuente usados | Papel vegetal, Portaobjeto, Portaobjeto extensor, material de transferencia autorizado, gradillas, muestra aprobada, gota de sangre propia, bata, guantes y antiséptico  |
 | Controles | 
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Resultado |  apartado 9.1] |
+| Interpretación |  apartado 12] |
+| Incidencias y acciones | apartado 11] |
 | Ruta de residuos | No aplica |
 | Estado de entrega | pendiente de revisión / entregado / corregido] |
