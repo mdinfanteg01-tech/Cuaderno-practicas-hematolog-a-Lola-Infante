@@ -216,7 +216,8 @@ _cuadrante_2.jpg)
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Uploading<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28" src="https://github.com/user-attachments/assets/f822412e-b511-4463-8414-6c8bd23d8a28" />
+![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Upload<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d42fb3d6-8657-4d8c-bd62-784d6727447d" />
+ing<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28" src="https://github.com/user-attachments/assets/>
  image.png…]()
 
 
@@ -227,7 +228,8 @@ _cuadrante_2.jpg)
 - **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 31" src="https://github.com/user-attachments/assets/15d63be4-09b3-4308-990b-1a3ec8fc88d2" />
+![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets<img wid<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 11 12 (1)" src="https://github.com/user-attachments/assets/d0a5eb2f-543a-490e-9db4-dc378807567d" />
+th="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 31" src="https://github.com/user-attachments/assets/15d63be4-09b3-4308-990b-1a3ec8fc88d2" />
 /P08/P08_08_cuadrante_5.jpg)
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
