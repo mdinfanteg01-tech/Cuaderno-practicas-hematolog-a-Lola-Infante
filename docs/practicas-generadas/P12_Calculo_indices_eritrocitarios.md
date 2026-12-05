@@ -271,13 +271,13 @@ Volumen corpuscular medio VCM, es la piedra angular para la clasificación morfo
 | Fecha | [26/11/2026 |
 | UD / RA / CE | `UD4 / RA03 / CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
 | Agrupamiento | Individual; una sola tabla de caso. |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Modalidad y origen de evidencia | Propia |
+| Materiales, equipo o fuente usados | No aplica|
+| Controles | No  procede |
+| Resultado |  apartado 9.1 |
+| Interpretación | apartado 12 |
+| Incidencias y acciones |  apartado 11 |
+| Ruta de residuos | No aplica|
 | Estado de entrega | / pendiente de revisión / entregado / corregido] |
 
 
