@@ -184,7 +184,8 @@ _carga_camara.jpg)
 - **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/P08_04_cuadrante_1.jpg)
+![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](..<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 57 59" src="https://github.com/user-attachments/assets/0ac80c9f-fae5-42be-9334-5ef02574ac7d" />
+/assets/P08/P08_04_cuadrante_1.jpg)
 
 ### Imagen 5 — Cuadrante 2
 
@@ -194,7 +195,8 @@ _carga_camara.jpg)
 - **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05![Uploading image.png…]()
+![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 30" src="https://github.com/user-attachments/assets/095bef36-7c2e-4a01-b08b-99ce9b820d1d" />
+05<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d474ee1d-7ef8-4d64-a97a-fc8b703e6034" />
 _cuadrante_2.jpg)
 
 ### Imagen 6 — Cuadrante 3
@@ -203,6 +205,7 @@ _cuadrante_2.jpg)
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 18 07" src="https://github.com/user-attachments/assets/c2b74683-6596-4999-b718-2befb4b2669e" />
 
 ![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/P08_06_cuadrante_3.jpg)
 
@@ -213,7 +216,9 @@ _cuadrante_2.jpg)
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/P08_07_cuadrante_4.jpg)
+![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Uploading<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28" src="https://github.com/user-attachments/assets/f822412e-b511-4463-8414-6c8bd23d8a28" />
+ image.png…]()
+
 
 ### Imagen 8 — Cuadrante 5
 
@@ -222,7 +227,8 @@ _cuadrante_2.jpg)
 - **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/P08_08_cuadrante_5.jpg)
+![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 31" src="https://github.com/user-attachments/assets/15d63be4-09b3-4308-990b-1a3ec8fc88d2" />
+/P08/P08_08_cuadrante_5.jpg)
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
