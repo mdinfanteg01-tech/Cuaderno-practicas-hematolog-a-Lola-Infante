@@ -140,9 +140,19 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
+Cálculos (si procede) | 1º Cuadrante 26 eritrocitos. 2º Cuadrante 27 eritrocitos. 3º cuadrante 32 eritrocitos. 4º cuadrante 31 eritrocitos. 5º cuadrante 36 eritrocitos.  Dilución: 1:200 (2,5uL de sangre + 497,5uL de suero fisiologico= 0,5mL) D=200.
+Volumen contado. 5x0,04 mm2 x 0,1mm=0,02uL
+Hematíes /uL= N x D /0,02= 152 x 200 /0,02= 1 520 000 hematíes/uL
+Conversión: x 1 000 000= 1,52 x 10 (12) hematies/L
+Comprobaciones:
+Media por cuadrante: 30,4 hematies, con desviación típica 4,0. Es del orden de lo esperable por azar (30,4=5,5), así que la distribución parece homogénea.
+Error estadístico: con 152 células es aproximadamente 1/152 = 8%. Es el doble que con unas 1000 células, porque se ha contado muy poco volumen.
+Concordancia entre lados
+Orden de magnitud: unas 30 células por cuadrante con 1:200 es bastante menos que las 100 que se esperan en sangre humana habitual. No es un juicio diagnostico.
+ |
+| Configuración de equipos (si procede) | Microscopio óptico, objetivo 40x. Camara de Neubauer, profundidad 0,1mm cubreobjetos especifico.
+Regla de bordes: confirma: por defecto se incluyen los contactos superior e izquierdo y se excluyen inferior y derecho.|
+| Características del producto o resultado final |Recuento de 26 a 36 hematíes por cuadrante (media 30,4; desviación típica 4,0), sin diferencias llamativas entre cuadrantes. Resultado: 1,52x10^12) hematies/L (1,52 x 10^6/uL). Limitaciones: un solo lado, error estadístico de aproximadamente 8% (1/V152) y recuento por cuadrante inferior al esperable con 1:200.   
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
