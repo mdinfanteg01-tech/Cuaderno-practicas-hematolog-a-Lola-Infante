@@ -211,12 +211,14 @@ _cuadrante_2.jpg)
 
 ### Imagen 7 — Cuadrante 4
 
-- **Archivo previsto:** `../assets/P08/P08_07_cuadrante_4.jpg`
+- **Archivo previsto:** `../assets/P08/P08_07_c<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28 (1)" src="https://github.com/user-attachments/assets/84361988-8d04-4066-b9c5-f7927f34f75d" />
+uadrante_4.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Upload<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d42fb3d<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 11 12 (2)" src="https://github.com/user-attachments/assets/8cc49b81-d717-4d45-8f75-46c11cf7f9cf" />
+![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Upload<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d42fb3d<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 11 12 (2)" src="https://github.com/user-attachment<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28 (2)" src="https://github.com/user-attachments/assets/dcbd1747-88f7-4a57-98c1-61743733b62c" />
+
 6-8657-4d8c-bd62-784d6727447d" />
 ing<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28" src="https://github.com/user-attachments/assets/>
  image.png…]()
