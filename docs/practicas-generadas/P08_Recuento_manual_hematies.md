@@ -188,7 +188,8 @@ _carga_camara.jpg)
 
 ### Imagen 5 — Cuadrante 2
 
-- **Archivo previsto:** `../assets/P08/P08_05_cuadrante_2.jpg`
+- **Archivo previsto:** `../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/6c7966cf-4f61-44b1-91a7-aacfc63996c8" />
+.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
 - **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
