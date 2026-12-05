@@ -187,7 +187,8 @@ runwald.jpg
 - **Pie de foto:** Eritrocitos anucleados, redondeados, rosa-anaranjados, con palidez central.
 - **Imagen del alumnado:** 
 
-![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
+![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/ee565f4f-cb04-465f-8bd1-d76e2389c613" />
+.jpg)
 
 *Figura 5. Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -209,7 +210,8 @@ runwald.jpg
 - **Pie de foto:** Eosinófilo: núcleo bilobulado y gránulos grandes rojo-anaranjados.
 - **Imagen del alumnado:** 
 
-![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
+![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="720" height="1640" alt="image" src="https://github.com/user-attachments/assets/0b1617b8-c12e-4cb4-8564-4799950c14b8" />
+.jpg)
 
 *Figura 7. Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -232,7 +234,8 @@ runwald.jpg
 - **Pie de foto:** Monocito: célula grande, núcleo indentado o reniforme y citoplasma gris-azulado.
 - **Imagen del alumnado:** 
 
-![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
+![Monocito observado en la extensión sanguínea teñida.](../asset<img width="719" height="893" alt="image" src="https://github.com/user-attachments/assets/987b506e-57d3-478a-96df-70a4d0b269ac" />
+)
 
 *Figura 9. Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -256,7 +259,8 @@ runwald.jpg
 - **Pie de foto:** Plaqueta: fragmento pequeño púrpura en fondo azul pálido.
 - **Imagen del alumnado:** 
 
-![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
+![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P0<img width="720" height="1640" alt="image" src="https://github.com/user-attachments/assets/93847b1e-1678-4701-8fe7-9dc8d503df78" />
+6_11_plaqueta.jpg)
 
 *Figura 11. Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
