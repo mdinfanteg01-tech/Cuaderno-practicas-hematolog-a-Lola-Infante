@@ -139,8 +139,8 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Portaobjetos, cristalizador y puente de tinción, pipeta Pasteur, frasco lavador y tubo de ensayo |
-| Equipos | Microscopio|
+| Instrumental | Papel vegetal, portaobjetos, portaobjetos extensor, cristalizador y puente de tinción, pipeta Pasteur, frasco lavador y tubo de ensayo y gradillas. EPI. |
+| Equipos | Microscopio óptico, aceite de inmersión.|
 | Reactivos/materiales | Metanol, colorante Giemsa y agua destilada|
 
 | Residuo previsto | Tipo |
@@ -170,8 +170,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/<img width="1445" height="1088" alt="P05_01_materiales" src="https://github.com/user-attachments/assets/12d3d47f-49ca-4abb-bbf6-20fdd5ae0db4" />`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
-- **Pie de foto:** [Identifica el reactivo, los recipientes, el microscopio y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Materiales  previstos  para tinción de Giemsa, elaboración propia.
+- **Imagen del alumnado:** 
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05<img width="1445" height="1088" alt="P05_01_materiales" src="https://github.com/user-attachments/assets/8a93d452-9235-415a-8ce0-ac98b269fbc6" />jpg)
 
@@ -181,8 +181,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 - **Archivo previsto:** `../assets/P05/<img width="1200" height="1600" alt="P05_02_extension previa" src="https://github.com/user-attachments/assets/51fc3f1b-a70d-496b-8c9d-c0780971e184" />jpg`
 - **Texto alternativo:** Extensión sanguínea antes de aplicar la tinción de Giemsa.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su procedencia y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Imagen propia de extensión sanguínea.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea antes de aplicar la tinción de Giemsa.](../assets/<img width="1200" height="1600" alt="P05_02_extension previa" src="https://github.com/user-attachments/assets/b094d275-4699-4ee8-9d06-4f4ca8b24fad" />jpg)
 P05_02_extension_previa
@@ -192,8 +192,8 @@ P05_02_extension_previa
 
 - **Archivo previsto:** `../assets/P05/<img width="1536" height="2040" alt="P05_03_preparación_giemsa" src="https://github.com/user-attachments/assets/484c2790-2c07-4cea-b6e0-acce318018b9" />jpg`
 - **Texto alternativo:** Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.
-- **Pie de foto:** [Documenta la preparación solo si está autorizada e identifica el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se preparó la solución.]
+- **Pie de foto:**  Preparación  de la tinción de Giemsa.
+- **Imagen del alumnado:** 
 
 ![Solución de Giemsa preparada extemporáneamente con parámetros validados localmente.](../assets/P05/<img width="1536" height="2040" alt="P05_03_preparación_giemsa" src="https://github.com/user-attachments/assets/acb30793-89bb-4dc5-bc18-3b461b23020a" />.jpg)
 
@@ -203,8 +203,8 @@ P05_02_extension_previa
 
 - **Archivo previsto:** `../assets/P05/<img width="1536" height="2040" alt="P05_04 fijación _metanol" src="https://github.com/user-attachments/assets/ff86e393-9d4b-4e8a-9b54-a5efd9c23a5c" />.jpg`
 - **Texto alternativo:** Extensión sanguínea durante la fijación con metanol, si está autorizada.
-- **Pie de foto:** [Indica si la imagen documenta una ejecución real, una demostración o material docente autorizado.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
+- **Pie de foto:**  Ejecución real, material docente autorizado.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea durante la fijación con metanol, si está autorizada.](../assets/P05/<img width="1536" height="2040" alt="P05_04 fijación _metanol" src="https://github.com/user-attachments/assets/9890ff88-e6ad-49fa-917e-9ff904850d02" />jpg)
 
@@ -214,8 +214,8 @@ P05_02_extension_previa
 
 - **Archivo previsto:** `../assets/P05<img width="1536" height="2040" alt="P05_05_aplicación giemsa" src="https://github.com/user-attachments/assets/3f71a20b-75bf-4865-b2f5-b2633d84a32f" />jpg`
 - **Texto alternativo:** Extensión cubierta con solución de Giemsa durante la tinción autorizada.
-- **Pie de foto:** [Identifica la fase y el origen de la imagen; no incluyas parámetros no confirmados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se realizó esta fase.]
+- **Pie de foto:** Extensión cubierta con solución de Giemsa en tinción propia.
+- **Imagen del alumnado:** 
 
 ![Extensión cubierta con solución de Giemsa durante la tinción autorizada.](../assets/P05/<img width="1536" height="2040" alt="P05_05_aplicación giemsa" src="https://github.com/user-attachments/assets/7be45b09-ade7-4ca6-a299-927b5fb775c9" />jpg)
 
@@ -225,8 +225,8 @@ P05_02_extension_previa
 
 - **Archivo previsto:** `../assets/P05/<img width="699" height="1200" alt="P05_06_extension teñida" src="https://github.com/user-attachments/assets/f15759f5-8b57-4c63-808e-119593bcdea8" />jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción de Giemsa y el secado.
-- **Pie de foto:** [Describe el aspecto general y la procedencia, sin atribuir hallazgos no observados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no se obtuvo esta preparación.]
+- **Pie de foto:**  Extensión sanguínea seca.
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea tras completar la tinción de Giemsa y el secado.](../assets/<img width="699" height="1200" alt="P05_06_extension teñida" src="https://github.com/user-attachments/assets/245e7578-4725-4c35-92e1-31a2f985d06a" />.jpg)
 
@@ -236,8 +236,8 @@ P05_02_extension_previa
 
 - **Archivo previsto:** `../assets/P05/P05_07_eritrocito_plaquetas.jpg`
 - **Texto alternativo:** Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.
-- **Pie de foto:** [Identifica eritrocitos y plaquetas si son visibles; indica origen/modalidad y aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
+- **Pie de foto:**  Eritrocitos en extensión sanguínea teñida con Giemsa.
+- **Imagen del alumnado:** 
 
 ![Eritrocitos y plaquetas observados en una extensión teñida con Giemsa.](../assets/P05/<img width="1200" height="1600" alt="P05 07 eritrocitos - plaquetas" src="https://github.com/user-attachments/assets/caec6fac-d3b3-4d9a-bd80-a1e881cdb34b" />)
 
@@ -247,8 +247,8 @@ P05_02_extension_previa
 
 - **Archivo previsto:** `../assets/P05/P05_08_leucocitos.jpg`
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
-- **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
+- **Pie de foto:**  Linfocitos y monocitos en extensión sanguínea teñida con Giemsa.
+- **Imagen del alumnado:
 
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/<img width="1200" height="1600" alt="P05 08 neutrolfilo, monocitos" src="https://github.com/user-attachments/assets/2044feec-ace8-4c20-9be8-fe8c6c0ce8e3" />)
 
