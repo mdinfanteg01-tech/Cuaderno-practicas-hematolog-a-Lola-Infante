@@ -162,8 +162,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_01_preparacion.jpg`
 - **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
-- **Pie de foto:** [Describe los materiales y la muestra codificada; indica procedencia y modalidad, sin fotografiar etiquetas identificativas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Materiales y muestra codificada.
+- **Imagen del alumnado:** 
 
 ![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/P08_<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/5b3815b8-98df-4d37-8a17-ad1ebf35420e" />
 01_preparacion.jpg)
@@ -172,8 +172,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
 - **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
-- **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Dilución (1:200/1:100) con diluyente.
+- **Imagen del alumnado:** 
 
 ![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P0<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/671bbf50-cf15-4d08-961d-c4ef0bfad474" />
 8/P08_02_dilucion.jpg)
@@ -182,8 +182,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_03_carga_camara.jpg`
 - **Texto alternativo:** Carga por capilaridad de la cámara Improved Neubauer con la dilución preparada.
-- **Pie de foto:** [Documenta la carga y señala si se observan burbujas, rebose o llenado irregular; indica la modalidad y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:**  Carga por capilaridad, sin burbujas. No hubo llenado irregular.
+- **Imagen del alumnado:** 
 
 ![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/P08_03<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/36d7b8d9-4586-446a-a3ed-49e26d99e008" />
 _carga_camara.jpg)
@@ -192,8 +192,8 @@ _carga_camara.jpg)
 
 - **Archivo previsto:** `../assets/P08/P08_04_cuadrante_1.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 1 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Cuadrante 1. Recuento: 26 hematíes.
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](..<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 57 59" src="https://github.com/user-attachments/assets/0ac80c9f-fae5-42be-9334-5ef02574ac7d" />
 /assets/P08/P08_04_cuadrante_1.jpg)
@@ -203,8 +203,8 @@ _carga_camara.jpg)
 - **Archivo previsto:** `../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/6c7966cf-4f61-44b1-91a7-aacfc63996c8" />
 .jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:**  Cuadrante 2. Recuento 27 hematíes.
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 30" src="https://github.com/user-attachments/assets/095bef36-7c2e-4a01-b08b-99ce9b820d1d" />
 05<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d474ee1d-7ef8-4d64-a97a-fc8b703e6034" />
@@ -214,7 +214,7 @@ _cuadrante_2.jpg)
 
 - **Archivo previsto:** `../assets/P08/P08_06_cuadrante_3.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
+- **Pie de foto:** Cuadrante 3. Recuento: 32 hematíes.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 18 07" src="https://github.com/user-attachments/assets/c2b74683-6596-4999-b718-2befb4b2669e" />
 
@@ -225,8 +225,8 @@ _cuadrante_2.jpg)
 - **Archivo previsto:** `../assets/P08/P08_07_c<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28 (1)" src="https://github.com/user-attachments/assets/84361988-8d04-4066-b9c5-f7927f34f75d" />
 uadrante_4.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Cuadrante 4. Recuento 31 hematíes.
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../![Upload<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d42fb3d<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 11 12 (2)" src="https://github.com/user-attachment<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28 (2)" src="https://github.com/user-attachments/assets/dcbd1747-88f7-4a57-98c1-61743733b62c" />
 
@@ -239,8 +239,8 @@ ing<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 58 28" s
 
 - **Archivo previsto:** `../assets/P08/P08_08_cuadrante_5.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 5 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Cuadrante 5. Recuento: 36 hematíes.  
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets<img wid<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 13 11 12 (1)" src="https://github.com/user-attachments/assets/d0a5eb2f-543a-490e-9db4-dc378807567d" />
 th="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 31" src="https://github.com/user-attachments/assets/15d63be4-09b3-4308-990b-1a3ec8fc88d2" />
@@ -250,7 +250,7 @@ th="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 53 31" src="https:/
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Recuento por cuadrante (26-36) inferior al esperable con 1:200 (unas 100 células)| Dilución real mayor que la prevista (poca sangre pipeteada o aire en la punta), mezcla insuficiente o muestra distinta de la habitual.   
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
